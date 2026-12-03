@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400">
+<rect width="1000" height="400" fill="white"/>
+<text x="500.0" y="24" text-anchor="middle" font-size="18" font-family="Arial" font-weight="bold">short_duration | medium severity</text>
+<text x="500.0" y="45" text-anchor="middle" font-size="13" font-family="Arial">FDI_00001 - solar_mw</text>
+<rect x="453.47826086956525" y="75" width="153.04347826086962" height="265" fill="#ffdddd" opacity="0.65"/>
+<line x1="90" y1="340.0" x2="970" y2="340.0" stroke="#dddddd"/>
+<text x="80" y="344.0" text-anchor="end" font-size="12" font-family="Arial">-1.156</text>
+<line x1="90" y1="287.0" x2="970" y2="287.0" stroke="#dddddd"/>
+<text x="80" y="291.0" text-anchor="end" font-size="12" font-family="Arial">-0.8336</text>
+<line x1="90" y1="234.0" x2="970" y2="234.0" stroke="#dddddd"/>
+<text x="80" y="238.0" text-anchor="end" font-size="12" font-family="Arial">-0.5112</text>
+<line x1="90" y1="181.0" x2="970" y2="181.0" stroke="#dddddd"/>
+<text x="80" y="185.0" text-anchor="end" font-size="12" font-family="Arial">-0.1888</text>
+<line x1="90" y1="128.00000000000003" x2="970" y2="128.00000000000003" stroke="#dddddd"/>
+<text x="80" y="132.00000000000003" text-anchor="end" font-size="12" font-family="Arial">0.1336</text>
+<line x1="90" y1="75.0" x2="970" y2="75.0" stroke="#dddddd"/>
+<text x="80" y="79.0" text-anchor="end" font-size="12" font-family="Arial">0.456</text>
+<text x="90.0" y="360" text-anchor="middle" font-size="12" font-family="Arial">0.0</text>
+<text x="200.0" y="360" text-anchor="middle" font-size="12" font-family="Arial">2.9</text>
+<text x="310.0" y="360" text-anchor="middle" font-size="12" font-family="Arial">5.8</text>
+<text x="420.0" y="360" text-anchor="middle" font-size="12" font-family="Arial">8.6</text>
+<text x="530.0" y="360" text-anchor="middle" font-size="12" font-family="Arial">11.5</text>
+<text x="640.0" y="360" text-anchor="middle" font-size="12" font-family="Arial">14.4</text>
+<text x="750.0" y="360" text-anchor="middle" font-size="12" font-family="Arial">17.2</text>
+<text x="860.0" y="360" text-anchor="middle" font-size="12" font-family="Arial">20.1</text>
+<text x="970.0" y="360" text-anchor="middle" font-size="12" font-family="Arial">23.0</text>
+<path d="M90 75 V340 H970" stroke="black" fill="none"/>
+<polyline points="90.00,166.40 128.26,133.52 166.52,166.40 204.78,133.52 243.04,133.52 281.30,215.72 319.57,117.08 357.83,149.96 396.09,149.96 434.35,149.96 472.61,182.84 510.87,149.96 549.13,133.52 587.39,117.08 625.65,149.96 663.91,182.84 702.17,149.96 740.43,133.52 778.70,149.96 816.96,149.96 855.22,133.52 893.48,100.65 931.74,149.96 970.00,133.52" fill="none" stroke="#1565C0" stroke-width="1.8"/>
+<polyline points="90.00,166.40 128.26,133.52 166.52,166.40 204.78,133.52 243.04,133.52 281.30,215.72 319.57,117.08 357.83,149.96 396.09,149.96 434.35,149.96 472.61,314.35 510.87,281.48 549.13,265.04 587.39,248.60 625.65,149.96 663.91,182.84 702.17,149.96 740.43,133.52 778.70,149.96 816.96,149.96 855.22,133.52 893.48,100.65 931.74,149.96 970.00,133.52" fill="none" stroke="#C62828" stroke-width="1.8"/>
+<circle cx="472.6086956521739" cy="314.35483870967744" r="2.5" fill="#C62828"/>
+<circle cx="510.8695652173913" cy="281.47642679900747" r="2.5" fill="#C62828"/>
+<circle cx="549.1304347826087" cy="265.03722084367246" r="2.5" fill="#C62828"/>
+<circle cx="587.391304347826" cy="248.59801488833747" r="2.5" fill="#C62828"/>
+<text x="500.0" y="390" text-anchor="middle" font-size="13" font-family="Arial">Elapsed time (minutes)</text>
+<text x="20" y="200.0" transform="rotate(-90 20 200.0)" text-anchor="middle" font-size="13" font-family="Arial">Measurement (kW)</text>
+<line x1="650" y1="60" x2="680" y2="60" stroke="#1565C0" stroke-width="2"/>
+<text x="688" y="64" font-size="12" font-family="Arial">Normal</text>
+<line x1="785" y1="60" x2="815" y2="60" stroke="#C62828" stroke-width="2"/>
+<text x="823" y="64" font-size="12" font-family="Arial">Final measurement</text>
+</svg>

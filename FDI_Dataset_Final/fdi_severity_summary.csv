@@ -1,0 +1,10 @@
+split,severity,Scheduled_Events,Actual_FDI_Rows,Modified_Values
+test,high,7,214,369
+test,low,7,103,191
+test,medium,17,403,549
+train,high,105,2458,3709
+train,low,108,2665,4076
+train,medium,162,3926,6097
+validation,high,25,534,759
+validation,low,24,493,691
+validation,medium,33,696,1017

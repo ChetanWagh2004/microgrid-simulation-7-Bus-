@@ -1,0 +1,13 @@
+split,fdi_type,Scheduled_Events,Scheduled_Rows,Actual_FDI_Rows,Mean_Duration_Minutes
+test,constant_bias,10,262,262,26.2
+test,gradual_ramp,7,312,312,44.57142857142857
+test,random_corruption,7,128,128,18.285714285714285
+test,short_duration,7,18,18,2.5714285714285716
+train,constant_bias,127,4275,4275,33.661417322834644
+train,gradual_ramp,97,3239,3216,33.391752577319586
+train,random_corruption,78,1322,1322,16.94871794871795
+train,short_duration,73,236,236,3.232876712328767
+validation,constant_bias,30,942,942,31.4
+validation,gradual_ramp,12,350,345,29.166666666666668
+validation,random_corruption,22,384,384,17.454545454545453
+validation,short_duration,18,52,52,2.888888888888889

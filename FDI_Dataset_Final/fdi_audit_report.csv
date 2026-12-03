@@ -1,0 +1,30 @@
+Validation_Check,Passed,Status
+Correct dataset dimensions,True,PASS
+Correct measurement features,True,PASS
+Unique timestamps,True,PASS
+Chronological timestamps,True,PASS
+Timestamp alignment,True,PASS
+Continuous one-minute sampling,True,PASS
+No missing values,True,PASS
+No infinite values,True,PASS
+Valid binary labels,True,PASS
+Correct classification labels,True,PASS
+Correct modification mask,True,PASS
+Normal samples unchanged,True,PASS
+No unscheduled corruption,True,PASS
+Event annotations consistent,True,PASS
+Unique event identifiers,True,PASS
+Event schedule reconstructed,True,PASS
+Only scheduled channels modified,True,PASS
+Channel annotation totals consistent,True,PASS
+Measurement resolution preserved,True,PASS
+Physical measurement bounds respected,True,PASS
+Original ground truth unchanged,True,PASS
+Original ideal measurements unchanged,True,PASS
+Original normal measurements unchanged,True,PASS
+train: Both classes present,True,PASS
+train: Correct sample count,True,PASS
+validation: Both classes present,True,PASS
+validation: Correct sample count,True,PASS
+test: Both classes present,True,PASS
+test: Correct sample count,True,PASS

@@ -1,0 +1,38 @@
+feature_name,meter_id,location,quantity,unit,role
+bus_1_vm_pu,VM_01,Bus 1,Voltage magnitude,pu,model_input
+bus_2_vm_pu,VM_02,Bus 2,Voltage magnitude,pu,model_input
+bus_3_vm_pu,VM_03,Bus 3,Voltage magnitude,pu,model_input
+bus_4_vm_pu,VM_04,Bus 4,Voltage magnitude,pu,model_input
+bus_5_vm_pu,VM_05,Bus 5,Voltage magnitude,pu,model_input
+bus_6_vm_pu,VM_06,Bus 6,Voltage magnitude,pu,model_input
+bus_7_vm_pu,VM_07,Bus 7,Voltage magnitude,pu,model_input
+line_1_p_from_mw,LM_01,"Line 1, PCC end",Active power,MW,model_input
+line_1_q_from_mvar,LM_01,"Line 1, PCC end",Reactive power,Mvar,model_input
+line_1_i_from_a,LM_01,"Line 1, PCC end",Current magnitude,A,model_input
+line_2_p_from_mw,LM_02,"Line 2, PCC end",Active power,MW,model_input
+line_2_q_from_mvar,LM_02,"Line 2, PCC end",Reactive power,Mvar,model_input
+line_2_i_from_a,LM_02,"Line 2, PCC end",Current magnitude,A,model_input
+line_3_p_from_mw,LM_03,"Line 3, PCC end",Active power,MW,model_input
+line_3_q_from_mvar,LM_03,"Line 3, PCC end",Reactive power,Mvar,model_input
+line_3_i_from_a,LM_03,"Line 3, PCC end",Current magnitude,A,model_input
+line_4_p_from_mw,LM_04,"Line 4, PCC end",Active power,MW,model_input
+line_4_q_from_mvar,LM_04,"Line 4, PCC end",Reactive power,Mvar,model_input
+line_4_i_from_a,LM_04,"Line 4, PCC end",Current magnitude,A,model_input
+line_5_p_from_mw,LM_05,"Line 5, PCC end",Active power,MW,model_input
+line_5_q_from_mvar,LM_05,"Line 5, PCC end",Reactive power,Mvar,model_input
+line_5_i_from_a,LM_05,"Line 5, PCC end",Current magnitude,A,model_input
+line_6_p_from_mw,LM_06,"Line 6, PCC end",Active power,MW,model_input
+line_6_q_from_mvar,LM_06,"Line 6, PCC end",Reactive power,Mvar,model_input
+line_6_i_from_a,LM_06,"Line 6, PCC end",Current magnitude,A,model_input
+solar_mw,PV_01,Bus 2,Active power,MW,model_input
+wind_mw,WT_01,Bus 3,Active power,MW,model_input
+residential_mw,RES_01,Bus 5,Active power,MW,model_input
+residential_mvar,RES_01,Bus 5,Reactive power,Mvar,model_input
+commercial_mw,COM_01,Bus 6,Active power,MW,model_input
+commercial_mvar,COM_01,Bus 6,Reactive power,Mvar,model_input
+industrial_mw,IND_01,Bus 7,Active power,MW,model_input
+industrial_mvar,IND_01,Bus 7,Reactive power,Mvar,model_input
+battery_mw,BESS_01,Bus 4,Active power,MW,model_input
+battery_soc_percent,BMS_01,Bus 4,State of charge,%,model_input
+grid_mw,PCC_01,Bus 1,Active power,MW,model_input
+grid_mvar,PCC_01,Bus 1,Reactive power,Mvar,model_input

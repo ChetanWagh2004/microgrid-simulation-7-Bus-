@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400">
+<rect width="1000" height="400" fill="white"/>
+<text x="500.0" y="24" text-anchor="middle" font-size="18" font-family="Arial" font-weight="bold">random_corruption | medium severity</text>
+<text x="500.0" y="45" text-anchor="middle" font-size="13" font-family="Arial">FDI_00002 - line_6_i_from_a</text>
+<rect x="343.33333333333337" y="75" width="373.33333333333337" height="265" fill="#ffdddd" opacity="0.65"/>
+<line x1="90" y1="340.0" x2="970" y2="340.0" stroke="#dddddd"/>
+<text x="80" y="344.0" text-anchor="end" font-size="12" font-family="Arial">7.3096</text>
+<line x1="90" y1="286.99999999999983" x2="970" y2="286.99999999999983" stroke="#dddddd"/>
+<text x="80" y="290.99999999999983" text-anchor="end" font-size="12" font-family="Arial">7.4138</text>
+<line x1="90" y1="234.0000000000001" x2="970" y2="234.0000000000001" stroke="#dddddd"/>
+<text x="80" y="238.0000000000001" text-anchor="end" font-size="12" font-family="Arial">7.5179</text>
+<line x1="90" y1="180.99999999999991" x2="970" y2="180.99999999999991" stroke="#dddddd"/>
+<text x="80" y="184.99999999999991" text-anchor="end" font-size="12" font-family="Arial">7.6221</text>
+<line x1="90" y1="128.0000000000002" x2="970" y2="128.0000000000002" stroke="#dddddd"/>
+<text x="80" y="132.0000000000002" text-anchor="end" font-size="12" font-family="Arial">7.7262</text>
+<line x1="90" y1="75.0" x2="970" y2="75.0" stroke="#dddddd"/>
+<text x="80" y="79.0" text-anchor="end" font-size="12" font-family="Arial">7.8304</text>
+<text x="90.0" y="360" text-anchor="middle" font-size="12" font-family="Arial">0.0</text>
+<text x="200.0" y="360" text-anchor="middle" font-size="12" font-family="Arial">4.1</text>
+<text x="310.0" y="360" text-anchor="middle" font-size="12" font-family="Arial">8.2</text>
+<text x="420.0" y="360" text-anchor="middle" font-size="12" font-family="Arial">12.4</text>
+<text x="530.0" y="360" text-anchor="middle" font-size="12" font-family="Arial">16.5</text>
+<text x="640.0" y="360" text-anchor="middle" font-size="12" font-family="Arial">20.6</text>
+<text x="750.0" y="360" text-anchor="middle" font-size="12" font-family="Arial">24.8</text>
+<text x="860.0" y="360" text-anchor="middle" font-size="12" font-family="Arial">28.9</text>
+<text x="970.0" y="360" text-anchor="middle" font-size="12" font-family="Arial">33.0</text>
+<path d="M90 75 V340 H970" stroke="black" fill="none"/>
+<polyline points="90.00,141.35 116.67,100.65 143.33,141.35 170.00,156.62 196.67,141.35 223.33,151.53 250.00,121.00 276.67,141.35 303.33,182.06 330.00,182.06 356.67,182.06 383.33,192.24 410.00,207.50 436.67,192.24 463.33,197.32 490.00,192.24 516.67,187.15 543.33,182.06 570.00,207.50 596.67,227.85 623.33,176.97 650.00,187.15 676.67,166.79 703.33,182.06 730.00,166.79 756.67,146.44 783.33,166.79 810.00,156.62 836.67,182.06 863.33,156.62 890.00,161.71 916.67,166.79 943.33,166.79 970.00,187.15" fill="none" stroke="#1565C0" stroke-width="1.8"/>
+<polyline points="90.00,141.35 116.67,100.65 143.33,141.35 170.00,156.62 196.67,141.35 223.33,151.53 250.00,121.00 276.67,141.35 303.33,182.06 330.00,182.06 356.67,258.38 383.33,258.38 410.00,314.35 436.67,227.85 463.33,268.56 490.00,314.35 516.67,273.65 543.33,217.68 570.00,299.09 596.67,304.18 623.33,227.85 650.00,253.29 676.67,212.59 703.33,273.65 730.00,166.79 756.67,146.44 783.33,166.79 810.00,156.62 836.67,182.06 863.33,156.62 890.00,161.71 916.67,166.79 943.33,166.79 970.00,187.15" fill="none" stroke="#C62828" stroke-width="1.8"/>
+<circle cx="356.6666666666667" cy="258.38325652841814" r="2.5" fill="#C62828"/>
+<circle cx="383.3333333333333" cy="258.38325652841814" r="2.5" fill="#C62828"/>
+<circle cx="410.0" cy="314.3548387096775" r="2.5" fill="#C62828"/>
+<circle cx="436.66666666666663" cy="227.85330261136716" r="2.5" fill="#C62828"/>
+<circle cx="463.33333333333337" cy="268.5599078341015" r="2.5" fill="#C62828"/>
+<circle cx="490.0" cy="314.3548387096775" r="2.5" fill="#C62828"/>
+<circle cx="516.6666666666667" cy="273.6482334869432" r="2.5" fill="#C62828"/>
+<circle cx="543.3333333333333" cy="217.6766513056838" r="2.5" fill="#C62828"/>
+<circle cx="570.0" cy="299.08986175115245" r="2.5" fill="#C62828"/>
+<circle cx="596.6666666666667" cy="304.1781874039942" r="2.5" fill="#C62828"/>
+<circle cx="623.3333333333334" cy="227.85330261136716" r="2.5" fill="#C62828"/>
+<circle cx="650.0" cy="253.29493087557603" r="2.5" fill="#C62828"/>
+<circle cx="676.6666666666666" cy="212.58832565284212" r="2.5" fill="#C62828"/>
+<circle cx="703.3333333333334" cy="273.6482334869432" r="2.5" fill="#C62828"/>
+<text x="500.0" y="390" text-anchor="middle" font-size="13" font-family="Arial">Elapsed time (minutes)</text>
+<text x="20" y="200.0" transform="rotate(-90 20 200.0)" text-anchor="middle" font-size="13" font-family="Arial">Measurement (A)</text>
+<line x1="650" y1="60" x2="680" y2="60" stroke="#1565C0" stroke-width="2"/>
+<text x="688" y="64" font-size="12" font-family="Arial">Normal</text>
+<line x1="785" y1="60" x2="815" y2="60" stroke="#C62828" stroke-width="2"/>
+<text x="823" y="64" font-size="12" font-family="Arial">Final measurement</text>
+</svg>

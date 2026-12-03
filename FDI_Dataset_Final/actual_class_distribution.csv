@@ -1,0 +1,4 @@
+Split,Total_Samples,Normal_Samples,FDI_Samples,Target_FDI_Samples,FDI_Percent,Target_FDI_Percent,Unmodified_Scheduled_Samples
+train,30240,21191,9049,9072,29.9239417989418,30.0,23
+validation,5760,4037,1723,1728,29.913194444444446,30.0,5
+test,7200,6480,720,720,10.0,10.0,0

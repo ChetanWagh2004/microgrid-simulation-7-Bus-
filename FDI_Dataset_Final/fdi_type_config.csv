@@ -1,0 +1,5 @@
+fdi_type,probability,min_duration_minutes,max_duration_minutes,description,probability_percent
+constant_bias,0.35,5,60,Persistent measurement offset,35.0
+gradual_ramp,0.25,10,60,Gradually increasing measurement deviation,25.0
+short_duration,0.2,1,5,Brief synthetic measurement corruption,20.0
+random_corruption,0.2,5,30,Irregular synthetic measurement deviations,20.0

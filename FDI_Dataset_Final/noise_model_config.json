@@ -1,0 +1,34 @@
+{
+    "random_seed": 202701,
+    "sampling_interval_minutes": 1,
+    "calibration_gain": "Fixed per measurement channel",
+    "calibration_offset": "Fixed per measurement channel",
+    "random_noise": "Gaussian relative and absolute noise",
+    "shared_noise": "Common random component within a meter",
+    "drift_model": "Stationary AR(1) drift for SOC",
+    "quantization": "Round to configured resolution",
+    "measurement_rules": {
+        "Voltage magnitude": {
+            "lower_bound": 0.0,
+            "upper_bound": null
+        },
+        "Current magnitude": {
+            "lower_bound": 0.0,
+            "upper_bound": null
+        },
+        "Active power": {
+            "lower_bound": null,
+            "upper_bound": null
+        },
+        "Reactive power": {
+            "lower_bound": null,
+            "upper_bound": null
+        },
+        "State of charge": {
+            "lower_bound": 0.0,
+            "upper_bound": 100.0
+        }
+    },
+    "ground_truth_modified": false,
+    "parameter_source": "Assumed engineering parameters, not field calibrated"
+}

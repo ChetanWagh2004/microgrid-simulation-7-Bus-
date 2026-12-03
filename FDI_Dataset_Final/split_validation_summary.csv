@@ -1,0 +1,4 @@
+split,Total_Samples,Passed_Samples,Failed_Samples
+test,7200,7200,0
+train,30240,30240,0
+validation,5760,5760,0

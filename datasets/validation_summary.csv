@@ -1,0 +1,11 @@
+validation_check,Passed,Failed,Pass Rate (%)
+convergence,1440,0,100.0
+voltage_limits,1440,0,100.0
+line_loading,1440,0,100.0
+grid_capacity,1440,0,100.0
+battery_power,1440,0,100.0
+battery_soc,1440,0,100.0
+active_balance,1440,0,100.0
+reactive_balance,1440,0,100.0
+data_integrity,1440,0,100.0
+all_passed,1440,0,100.0

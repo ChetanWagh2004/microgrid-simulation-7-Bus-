@@ -1,0 +1,4 @@
+Dataset,Start_Timestamp,End_Timestamp,Total_Samples,Input_Features,Normal_Samples,FDI_Samples,Normal_Percent,FDI_Percent,Missing_Values,Duplicate_Timestamps
+train,2026-01-01,2026-01-21 23:59:00,30240,37,21191,9049,70.0760582010582,29.9239417989418,0,0
+validation,2026-01-22,2026-01-25 23:59:00,5760,37,4037,1723,70.08680555555556,29.913194444444446,0,0
+test,2026-01-26,2026-01-30 23:59:00,7200,37,6480,720,90.0,10.0,0,0

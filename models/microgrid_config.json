@@ -1,0 +1,20 @@
+{
+    "grid_capacity_mva": 1.6,
+    "solar_capacity_mw": 0.5,
+    "wind_capacity_mw": 0.15,
+    "battery_power_mw": 0.25,
+    "battery_energy_mwh": 0.5,
+    "battery_min_soc": 20.0,
+    "battery_max_soc": 90.0,
+    "battery_initial_soc": 50.0,
+    "battery_charge_efficiency": 0.95,
+    "battery_discharge_efficiency": 0.95,
+    "residential_capacity_mw": 0.4,
+    "commercial_capacity_mw": 0.3,
+    "industrial_capacity_mw": 0.3,
+    "residential_pf": 0.95,
+    "commercial_pf": 0.95,
+    "industrial_pf": 0.9,
+    "min_voltage_pu": 0.95,
+    "max_voltage_pu": 1.05
+}

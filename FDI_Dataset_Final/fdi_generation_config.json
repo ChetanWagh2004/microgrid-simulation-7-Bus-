@@ -1,0 +1,194 @@
+{
+    "dataset_type": "Synthetic microgrid FDI detection dataset",
+    "simulation_days": 30,
+    "sampling_interval_minutes": 1,
+    "total_samples": 43200,
+    "measurement_features": [
+        "bus_1_vm_pu",
+        "bus_2_vm_pu",
+        "bus_3_vm_pu",
+        "bus_4_vm_pu",
+        "bus_5_vm_pu",
+        "bus_6_vm_pu",
+        "bus_7_vm_pu",
+        "line_1_p_from_mw",
+        "line_1_q_from_mvar",
+        "line_1_i_from_a",
+        "line_2_p_from_mw",
+        "line_2_q_from_mvar",
+        "line_2_i_from_a",
+        "line_3_p_from_mw",
+        "line_3_q_from_mvar",
+        "line_3_i_from_a",
+        "line_4_p_from_mw",
+        "line_4_q_from_mvar",
+        "line_4_i_from_a",
+        "line_5_p_from_mw",
+        "line_5_q_from_mvar",
+        "line_5_i_from_a",
+        "line_6_p_from_mw",
+        "line_6_q_from_mvar",
+        "line_6_i_from_a",
+        "solar_mw",
+        "wind_mw",
+        "residential_mw",
+        "residential_mvar",
+        "commercial_mw",
+        "commercial_mvar",
+        "industrial_mw",
+        "industrial_mvar",
+        "battery_mw",
+        "battery_soc_percent",
+        "grid_mw",
+        "grid_mvar"
+    ],
+    "number_of_features": 37,
+    "random_seed": 202801,
+    "target_fdi_ratios": {
+        "train": 0.3,
+        "validation": 0.3,
+        "test": 0.1
+    },
+    "split_sample_counts": {
+        "train": 30240,
+        "validation": 5760,
+        "test": 7200
+    },
+    "label_definitions": {
+        "0": "Normal measurement with sensor uncertainty",
+        "1": "Deliberately corrupted synthetic measurement"
+    },
+    "split_method": "Chronological",
+    "row_duplication": false,
+    "sensor_noise_in_both_classes": true,
+    "source_checksums": {
+        "ground_truth.csv": "cf846ceab3d37ad87b2ebfe415f1d29e5d1e5ab18ca258c48dc70787db05f108",
+        "ideal_measurements.csv": "1c2e7e2c408dc3a5d70d8b6699a99e341d1c0d087219fc28f84541db1d9759b0",
+        "normal_measurements.csv": "424734330563ac0f8655ba3ad15c6eb7b5181c7062c9d36dbc273a4c4fddc312"
+    },
+    "generation_status": "Completed and verified",
+    "fdi_type_config": {
+        "constant_bias": {
+            "probability": 0.35,
+            "min_duration_minutes": 5,
+            "max_duration_minutes": 60,
+            "description": "Persistent measurement offset"
+        },
+        "gradual_ramp": {
+            "probability": 0.25,
+            "min_duration_minutes": 10,
+            "max_duration_minutes": 60,
+            "description": "Gradually increasing measurement deviation"
+        },
+        "short_duration": {
+            "probability": 0.2,
+            "min_duration_minutes": 1,
+            "max_duration_minutes": 5,
+            "description": "Brief synthetic measurement corruption"
+        },
+        "random_corruption": {
+            "probability": 0.2,
+            "min_duration_minutes": 5,
+            "max_duration_minutes": 30,
+            "description": "Irregular synthetic measurement deviations"
+        }
+    },
+    "severity_config": {
+        "low": {
+            "probability": 0.3,
+            "min_multiplier": 1.0,
+            "max_multiplier": 3.0
+        },
+        "medium": {
+            "probability": 0.45,
+            "min_multiplier": 3.0,
+            "max_multiplier": 8.0
+        },
+        "high": {
+            "probability": 0.25,
+            "min_multiplier": 8.0,
+            "max_multiplier": 20.0
+        }
+    },
+    "affected_channel_config": {
+        "1": 0.6,
+        "2": 0.25,
+        "3": 0.15
+    },
+    "event_rules": {
+        "allow_overlapping_events": false,
+        "allow_cross_split_events": false,
+        "minimum_normal_gap_minutes": 1,
+        "allow_positive_deviation": true,
+        "allow_negative_deviation": true,
+        "preserve_measurement_resolution": true,
+        "modify_original_normal_data": false,
+        "modify_ground_truth": false,
+        "label_only_modified_rows": true
+    },
+    "corruption_scale_method": "Multiples of representative measurement uncertainty",
+    "corruption_reference_period": "Training split only",
+    "scenario_parameter_source": "Assumed synthetic benchmark parameters",
+    "schedule_seed": 202802,
+    "scheduled_events": 488,
+    "scheduled_fdi_samples": 11520,
+    "scheduling_method": "Random event durations and irregular normal gaps",
+    "corruption_seed": 202803,
+    "actual_fdi_samples": 11492,
+    "actual_normal_samples": 31708,
+    "total_modified_values": 17458,
+    "unmodified_scheduled_samples": 28,
+    "actual_fdi_percent": 26.601851851851855,
+    "label_assignment": "Label 1 only when at least one feature changes",
+    "corruption_bounds": {
+        "Voltage magnitude": [
+            0.0,
+            null
+        ],
+        "Current magnitude": [
+            0.0,
+            null
+        ],
+        "Active power": [
+            null,
+            null
+        ],
+        "Reactive power": [
+            null,
+            null
+        ],
+        "State of charge": [
+            0.0,
+            100.0
+        ]
+    },
+    "audit_checks_passed": 29,
+    "audit_checks_failed": 0,
+    "final_dataset_checksum": "e3a2bbaea0fd6a3039a185692f4c23f72fb3a14756d048397c7e69045bc12288",
+    "visualization_split": "train",
+    "ml_dataset_folder": "FDI_Dataset_Final\\ML_Dataset",
+    "exported_dataset_checksums": {
+        "train.csv": "ef3b8ffec1e649f40a97f6529eb0a53cbb9a52b69bfd31bed58472f3a04eac1f",
+        "validation.csv": "05470e306ce43c7a73b6ecaea76117579e24ca82156dd4b647e82ebad6473bf1",
+        "test.csv": "2fea95378927907c4f27029e822f68e7369bf2f818fb3a34166709a572f7523b"
+    },
+    "final_split_export_verified": true,
+    "normalization_applied": false,
+    "oversampling_applied": false,
+    "model_training_performed": false,
+    "readme_created": true,
+    "handover_package_created": true,
+    "handover_package_verified": true,
+    "handover_package": "FDI_Dataset_Final\\Microgrid_FDI_ML_Dataset.zip",
+    "handover_package_checksum": "ee7dad7939664fa08b48ee7c04ece8d2b618ac691769ecb384be10602b5532c3",
+    "handover_files": [
+        "train.csv",
+        "validation.csv",
+        "test.csv",
+        "feature_description.csv",
+        "model_schema.json",
+        "dataset_summary.csv",
+        "README.md",
+        "checksums.json"
+    ]
+}

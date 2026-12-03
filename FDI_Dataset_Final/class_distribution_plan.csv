@@ -1,0 +1,4 @@
+Split,Start_Time,End_Time,Total_Samples,Target_Normal_Samples,Target_FDI_Samples,Target_FDI_Percent
+train,2026-01-01,2026-01-21 23:59:00,30240,21168,9072,30.0
+validation,2026-01-22,2026-01-25 23:59:00,5760,4032,1728,30.0
+test,2026-01-26,2026-01-30 23:59:00,7200,6480,720,10.0

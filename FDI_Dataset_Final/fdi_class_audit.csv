@@ -1,0 +1,4 @@
+Split,Total_Samples,Normal_Samples,FDI_Samples,Actual_FDI_Percent,Target_FDI_Percent,Difference_pp
+train,30240,21191,9049,29.9239417989418,30.0,-0.07605820105819894
+validation,5760,4037,1723,29.913194444444446,30.0,-0.08680555555555247
+test,7200,6480,720,10.0,10.0,0.0

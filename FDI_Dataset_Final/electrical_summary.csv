@@ -1,0 +1,12 @@
+Parameter,Value
+Minimum bus voltage (pu),0.9990943492106239
+Maximum bus voltage (pu),1.00094096104437
+Maximum line loading (%),9.443261794635779
+Maximum utility apparent power (kVA),876.9362049010464
+Maximum utility loading (%),54.8085128063154
+Peak consumer demand (kW),853.3795008473705
+Peak renewable generation (kW),578.6003883034862
+Minimum battery SOC (%),20.0
+Maximum battery SOC (%),81.80658666732205
+Maximum active balance error (kW),3.817029186475862e-05
+Maximum reactive balance error (kVAR),9.584833482456645e-06
